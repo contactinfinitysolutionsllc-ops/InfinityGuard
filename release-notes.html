@@ -194,6 +194,10 @@ footer{
   <h1 class="page-title">What's New</h1>
   <p class="page-sub">Release history for InfinityGuard. Every version, every fix, every improvement — documented here.</p>
 
+  <!-- Newer Windows releases are added here automatically (assets/releases.js).
+       Raise data-newer-than only if you hand-write entries for newer versions. -->
+  <div id="ig-releases" data-newer-than="1.2.6" hidden></div>
+
   <!-- ── Extension v1.5.0 ── -->
   <div class="release">
     <div class="release-header">
@@ -844,5 +848,6 @@ footer{
   <div class="footer-copy">© 2026 Infinity Solutions LLC · All Rights Reserved</div>
 </footer>
 
+<script src="assets/releases.js" defer></script>
 </body>
 </html>
